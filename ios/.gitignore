@@ -1,0 +1,6 @@
+build/
+build-device/
+build-release/
+build-device.log
+*.xcodeproj
+Muxdeck/Info.plist
